@@ -1,0 +1,1087 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 18 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 37 0 R 39 0 R 41 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4427 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (01 / OVERVIEW) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Student Marks Predictor) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (A classroom learning guide to the application, data and calculations) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 651 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 651 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 680.50 Tm (THE PROJECT / A Streamlit application that estimates a final mark and pass/fail probabilities for) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 665.50 Tm (each selected subject.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 622.00 Tm (What you will learn) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 602.00 Tm (How the application collects inputs, where the records come from, how models are trained, and how) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 586.00 Tm (education difficulty and home study affect the final scenario. The guide also gives you a classroom) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 570.00 Tm (speaking script and likely questions.) Tj ET
+q 0.9333 0.9608 0.9725 rg 0.8353 0.8784 0.9098 RG 0.6 w 47.0 508 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 52.00 540.00 Tm (Inputs) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 52.00 526.70 Tm (Student + subject) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 165.25 533 m 173.25 533 l S Q
+q 0.9059 0.9569 0.9451 rg 0.8353 0.8784 0.9098 RG 0.6 w 175.25 508 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 180.25 540.00 Tm (Model) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 180.25 526.70 Tm (Baseline estimate) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 293.5 533 m 301.5 533 l S Q
+q 0.9333 0.9608 0.9725 rg 0.8353 0.8784 0.9098 RG 0.6 w 303.5 508 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 308.50 540.00 Tm (Scenario) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 308.50 526.70 Tm (Difficulty + study) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 421.75 533 m 429.75 533 l S Q
+q 0.9059 0.9569 0.9451 rg 0.8353 0.8784 0.9098 RG 0.6 w 431.75 508 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 436.75 540.00 Tm (Output) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 436.75 526.70 Tm (Score + chance) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 478.00 Tm (The key fact to remember) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 458.00 Tm (Math uses historical UCI records. The other nine subjects use generated demonstration data unless) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 442.00 Tm (you supply historical records. The education and study adjustments are assumptions, not measured) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 426.00 Tm (effects.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 365 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 365 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 394.50 Tm (Passing rule in this project: 40 or more out of 100 passes. A predicted probability is an estimate, not) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 379.50 Tm (a guarantee.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 336.00 Tm (Guide map) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 316.00 Tm (Pages 2-3: architecture and technologies. Pages 4-6: datasets, inputs and training. Pages 7-10:) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 300.00 Tm (generation, difficulty, study balance and probability. Pages 11-13: examples, evaluation and running) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 284.00 Tm (the app. Pages 14-16: limitations, presentation and references. Pages 17-18: rebuild steps and a) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 268.00 Tm (probability walkthrough.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (01) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5608 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (02 / ARCHITECTURE) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How the pieces fit together) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Follow the data from files to the screen.) Tj ET
+q 0.9333 0.9608 0.9725 rg 0.8353 0.8784 0.9098 RG 0.6 w 47.0 662 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 52.00 694.00 Tm (CSV) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 52.00 680.70 Tm (Historical / demo) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 165.25 687 m 173.25 687 l S Q
+q 0.9059 0.9569 0.9451 rg 0.8353 0.8784 0.9098 RG 0.6 w 175.25 662 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 180.25 694.00 Tm (Prepare) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 180.25 680.70 Tm (Validate + encode) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 293.5 687 m 301.5 687 l S Q
+q 0.9333 0.9608 0.9725 rg 0.8353 0.8784 0.9098 RG 0.6 w 303.5 662 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 308.50 694.00 Tm (Train) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 308.50 680.70 Tm (Fit models) Tj ET
+q 0.0314 0.4980 0.5098 RG 1.4 w 421.75 687 m 429.75 687 l S Q
+q 0.9059 0.9569 0.9451 rg 0.8353 0.8784 0.9098 RG 0.6 w 431.75 662 116.25 49 re B Q
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 436.75 694.00 Tm (Serve) Tj ET
+BT /F1 8.3 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 436.75 680.70 Tm (Streamlit UI) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 632.00 Tm (Two paths through the project) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 600 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 608.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 612.00 Tm (Historical path) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 595.50 Tm (The app loads the bundled Math CSV and any local subject_records.csv. Historical records) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 581.50 Tm (override demo models for matching subjects.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 550 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 558.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 562.00 Tm (Demo path) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 545.50 Tm (Nine subjects use generated records and saved joblib models. The generator can reproduce these) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 531.50 Tm (records with a fixed random seed.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 500 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 508.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 512.00 Tm (Prediction path) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 495.50 Tm (The user selects subjects and enters marks, study time and lecture understanding. Each subject) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 481.50 Tm (is processed separately.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 450 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 458.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 462.00 Tm (Scenario path) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 445.50 Tm (The app combines an assumed education deduction with a study-gap deduction. The displayed) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 431.50 Tm (probability is calculated from the adjusted grade scenario.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 403.00 Tm (Where the main logic lives) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 369 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 378.50 Tm (File) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 230.00 378.50 Tm (Role) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 369 m 548 369 l S Q
+q 0.9333 0.9608 0.9725 rg 47 344 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 353.50 Tm (app.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 230.00 353.50 Tm (Streamlit controls, input collection and results.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 344 m 548 344 l S Q
+q 1.0000 1.0000 1.0000 rg 47 319 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 328.50 Tm (src/subject_prediction.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 230.00 328.50 Tm (Validation, training, prediction and scenario formulas.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 319 m 548 319 l S Q
+q 0.9333 0.9608 0.9725 rg 47 294 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 303.50 Tm (src/train_demo_subjects.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 230.00 303.50 Tm (Generates simulated records and saves demo models.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 294 m 548 294 l S Q
+q 1.0000 1.0000 1.0000 rg 47 269 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 278.50 Tm (src/preprocessing.py / src/utils.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 230.00 278.50 Tm (Preprocessing, file paths, UCI conversion and persistence.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 269 m 548 269 l S Q
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (02) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 4814 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (03 / TECHNOLOGIES) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Technology stack) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (What each tool contributes to this application.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 686 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 695.50 Tm (Technology) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 200.00 695.50 Tm (Purpose in this project) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 686 m 548 686 l S Q
+q 0.9333 0.9608 0.9725 rg 47 661 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 670.50 Tm (Python) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 670.50 Tm (Runs the application, data preparation, model training and tests.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 661 m 548 661 l S Q
+q 1.0000 1.0000 1.0000 rg 47 636 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 645.50 Tm (Streamlit) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 645.50 Tm (Builds the browser interface with forms, sliders, menus and tables.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 636 m 548 636 l S Q
+q 0.9333 0.9608 0.9725 rg 47 611 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 620.50 Tm (pandas) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 620.50 Tm (Reads CSV files and organizes records as DataFrames.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 611 m 548 611 l S Q
+q 1.0000 1.0000 1.0000 rg 47 586 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 595.50 Tm (NumPy) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 595.50 Tm (Generates simulated values and performs array calculations.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 586 m 548 586 l S Q
+q 0.9333 0.9608 0.9725 rg 47 548 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 570.50 Tm (scikit-learn) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 570.50 Tm (Provides preprocessing, logistic regression, Ridge regression, calibration and) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 557.50 Tm (evaluation.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 548 m 548 548 l S Q
+q 1.0000 1.0000 1.0000 rg 47 510 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 532.50 Tm (SciPy) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 532.50 Tm (Supplies the normal cumulative distribution function used to smooth scenario) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 519.50 Tm (probabilities.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 510 m 548 510 l S Q
+q 0.9333 0.9608 0.9725 rg 47 485 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 494.50 Tm (joblib) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 494.50 Tm (Saves and loads trained model objects.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 485 m 548 485 l S Q
+q 1.0000 1.0000 1.0000 rg 47 460 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 469.50 Tm (Matplotlib / seaborn) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 469.50 Tm (Used by the older training and analysis workflow for charts.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 460 m 548 460 l S Q
+q 0.9333 0.9608 0.9725 rg 47 435 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 444.50 Tm (Jupyter / XGBoost) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 444.50 Tm (Notebooks and an optional candidate model in the older training workflow.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 435 m 548 435 l S Q
+q 1.0000 1.0000 1.0000 rg 47 410 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 419.50 Tm (unittest) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 200.00 419.50 Tm (Runs automated checks for validation, predictions and scenario behavior.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 410 m 548 410 l S Q
+q 0.9059 0.9569 0.9451 rg 47 350 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 350 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 379.50 Tm (The live subject app mainly uses logistic regression and Ridge. Random Forest and XGBoost belong) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 364.50 Tm (to the separate legacy comparison workflow.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (03) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4486 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (04 / DATA SOURCES) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (What data is used?) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Separate real observations from generated examples.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 694.00 Tm (Historical Math data) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 674.00 Tm (The bundled student-mat.csv comes from Paulo Cortez's UCI Student Performance dataset. It) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 658.00 Tm (contains 395 Math-course records from two Portuguese secondary schools. The original dataset) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 642.00 Tm (also contains a Portuguese-language file with 649 rows, but the current app does not use it as a) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 626.00 Tm (subject.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 602.00 Tm (The source has first, second and final grades G1, G2 and G3 on a 0-20 scale. The project converts) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 586.00 Tm (G3 to a 0-100 final_score by multiplying by 5. A score of at least 40 becomes the pass label.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 556.00 Tm (Synthetic subject data) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 536.00 Tm (The generator creates 1,500 rows for each of Physics, Mechanics, Programming, Indian Knowledge) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 520.00 Tm (System, Electrical, Chemistry, Electronics, Communication and Environmental. That is 13,500) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 504.00 Tm (simulated rows in total. The same assumed generating rules are used across subjects; separate) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 488.00 Tm (random samples do not establish real subject differences.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 450 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 459.50 Tm (Data location) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 259.00 459.50 Tm (Meaning) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 450 m 548 450 l S Q
+q 0.9333 0.9608 0.9725 rg 47 425 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 434.50 Tm (data/raw/student-mat.csv) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 259.00 434.50 Tm (Historical Math source.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 425 m 548 425 l S Q
+q 1.0000 1.0000 1.0000 rg 47 400 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 409.50 Tm (data/synthetic/subject_records.csv) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 259.00 409.50 Tm (Generated records. No real students are represented.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 400 m 548 400 l S Q
+q 0.9333 0.9608 0.9725 rg 47 375 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 384.50 Tm (models/synthetic_subject_models.joblib) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 259.00 384.50 Tm (Saved models trained on the generated records.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 375 m 548 375 l S Q
+q 1.0000 1.0000 1.0000 rg 47 337 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 359.50 Tm (data/raw/subject_records.csv) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 259.00 359.50 Tm (Optional local historical records that can replace a matching) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 259.00 346.50 Tm (subject.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 337 m 548 337 l S Q
+q 1.0000 0.9529 0.8510 rg 47 277 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 277 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 306.50 Tm (Source: Cortez, P. \(2008\), Student Performance, UCI Machine Learning Repository. CC BY 4.0.) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 291.50 Tm (DOI 10.24432/C5TG7T.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (04) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4754 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (05 / INPUTS) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (What goes into a prediction?) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Each subject gets its own input row.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 686 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 695.50 Tm (Input) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 221.00 695.50 Tm (Meaning and scale) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 686 m 548 686 l S Q
+q 0.9333 0.9608 0.9725 rg 47 648 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 670.50 Tm (Age, gender, internet) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 670.50 Tm (Shared student details. Age is numeric; gender and internet are) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 657.50 Tm (categories.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 648 m 548 648 l S Q
+q 1.0000 1.0000 1.0000 rg 47 610 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 632.50 Tm (G1 and G2) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 632.50 Tm (First and second period grades, each 0-20. Later-period grades often) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 619.50 Tm (carry substantial information.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 610 m 548 610 l S Q
+q 0.9333 0.9608 0.9725 rg 47 585 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 594.50 Tm (Absences) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 594.50 Tm (Recorded absence count, 0-93 in the interface.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 585 m 548 585 l S Q
+q 1.0000 1.0000 1.0000 rg 47 560 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 569.50 Tm (Weekly study time) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 569.50 Tm (One of four bands: under 2, 2-5, 5-10 or over 10 hours.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 560 m 548 560 l S Q
+q 0.9333 0.9608 0.9725 rg 47 535 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 544.50 Tm (Past failures) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 544.50 Tm (Number of past course failures, entered from 0 to 4.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 535 m 548 535 l S Q
+q 1.0000 1.0000 1.0000 rg 47 510 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 519.50 Tm (School support / paid classes) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 519.50 Tm (Yes/no indicators entered per subject.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 510 m 548 510 l S Q
+q 0.9333 0.9608 0.9725 rg 47 485 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 494.50 Tm (Lecture understanding) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 494.50 Tm (Self-reported slider from 0% to 100%. Used in the scenario adjustment.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 485 m 548 485 l S Q
+q 1.0000 1.0000 1.0000 rg 47 447 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 469.50 Tm (Education level / year) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 469.50 Tm (Standard 9th-12th, undergraduate years 1-4, postgraduate years 1-2.) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 221.00 456.50 Tm (Used for the optional difficulty scenario.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 447 m 548 447 l S Q
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 424.00 Tm (Parent education and family support are no longer requested in the UI. Existing trained pipelines still) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 408.00 Tm (expect those columns; missing values are filled from their training-set median or most frequent) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 392.00 Tm (category. They are not personalized inputs.) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 331 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 331 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 360.50 Tm (The original model inputs and the scenario inputs are different. Understanding and education year) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 345.50 Tm (are applied after the baseline prediction.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (05) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3950 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (06 / TRAINING) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How the models are trained) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Training learns patterns from examples with known final scores.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 688 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 696.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 700.00 Tm (Validate records) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 683.50 Tm (Check required columns, numeric ranges and allowed categories. Each subject needs at least 20) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 669.50 Tm (rows, including 5 passes and 5 fails.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 638 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 646.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 650.00 Tm (Create the target) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 633.50 Tm (Set pass_fail = 1 when final_score >= 40, otherwise 0. The numeric target is final_score.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 602 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 610.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 614.00 Tm (Split the data) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 597.50 Tm (Use a stratified 80/20 train/test split with random_state=42. The test set is held back from fitting) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 583.50 Tm (the models.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 552 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 560.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 564.00 Tm (Prepare features) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 547.50 Tm (Numeric inputs use median imputation and standard scaling. Categorical inputs use most-frequent) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 533.50 Tm (imputation and one-hot encoding.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 502 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 510.00 Tm (5) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 514.00 Tm (Fit two models) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 497.50 Tm (Logistic regression with sigmoid calibration estimates pass probability. Ridge regression estimates) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 483.50 Tm (the final score.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 452 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 460.00 Tm (6) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 464.00 Tm (Evaluate and save) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 447.50 Tm (Calculate holdout accuracy and Brier score. Save synthetic models with joblib. Store holdout score) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 433.50 Tm (errors for scenario calculations.) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 374 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 374 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 403.50 Tm (In the live app, historical models are fitted on first load and cached. Synthetic models load from the) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 388.50 Tm (saved artifact, or are generated and trained if the artifact is absent.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (06) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3149 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (07 / DATA GENERATION) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How synthetic records are made) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (The generator is a demonstration, not a survey.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 700.00 Tm (The script uses NumPy's random generator with seed 2026. It samples study bands, absences, past) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 684.00 Tm (failures and support indicators. A simulated ability value creates related first- and second-period) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 668.00 Tm (grades, with random noise and clipping to 0-20.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 638.00 Tm (The assumed final-score rule) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 581 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 581 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 610.50 Tm (Score = 5 x \(0.25 x G1 + 0.65 x G2 + 0.10 x 11\) + study term - absence term - failure term +) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 595.50 Tm (support terms + random noise.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 558.00 Tm (The study term is \(study band index - 1\) x 1.5. The absence term is 0.35 x \(absences - 5\). Each past) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 542.00 Tm (failure subtracts 2.5 points. School support and paid classes each add 0.5 when present. Gaussian) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 526.00 Tm (noise has standard deviation 8. Scores are clipped to 0-100.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 496.00 Tm (Why label the models synthetic?) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 476.00 Tm (These coefficients are chosen assumptions. They are not estimates of how real students learn. The) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 460.00 Tm (generator does not contain measured lecture understanding or education-year effects. A model can) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 444.00 Tm (perform well on generated test rows simply because they follow the same recipe.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 383 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 383 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 412.50 Tm (A synthetic holdout score measures how well the model reproduces the simulator. It cannot) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 397.50 Tm (establish accuracy for real students.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (07) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 3894 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (08 / SCENARIOS) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Education difficulty) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (The pass mark stays fixed at 40/100.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 700.00 Tm (The optional difficulty scenario subtracts an assumed number of points from the baseline grade. The) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 684.00 Tm (mapping is stored in EDUCATION_DIFFICULTY in src/subject_prediction.py.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 646 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 655.50 Tm (Education level) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 212.00 655.50 Tm (Year) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 407.00 655.50 Tm (Assumed deduction) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 646 m 548 646 l S Q
+q 0.9333 0.9608 0.9725 rg 47 621 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 630.50 Tm (Standard) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 212.00 630.50 Tm (9th / 10th / 11th / 12th) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 407.00 630.50 Tm (0 / 1 / 2 / 3 points) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 621 m 548 621 l S Q
+q 1.0000 1.0000 1.0000 rg 47 596 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 605.50 Tm (Undergraduate) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 212.00 605.50 Tm (1st / 2nd / 3rd / 4th) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 407.00 605.50 Tm (5 / 7 / 9 / 11 points) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 596 m 548 596 l S Q
+q 0.9333 0.9608 0.9725 rg 47 571 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 580.50 Tm (Postgraduate) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 212.00 580.50 Tm (1st / 2nd) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 407.00 580.50 Tm (13 / 15 points) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 571 m 548 571 l S Q
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 542.00 Tm (How the checkbox works) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 522.00 Tm (When enabled, the selected year contributes its deduction. When disabled, the education deduction) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 506.00 Tm (is zero. The lecture-understanding and study-gap adjustment still applies.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 476.00 Tm (Interpretation) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 456.00 Tm (This mapping is a what-if assumption chosen for the project. It does not prove that a postgraduate) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 440.00 Tm (student is 15 points less likely to score well. A grade earned at a higher level may already reflect that) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 424.00 Tm (level's difficulty, so applying a deduction can double count difficulty.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 363 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 363 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 392.50 Tm (Example: a baseline estimate of 60 and a 5-point education deduction gives 55 before the study-gap) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 377.50 Tm (adjustment. The cutoff remains 40.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (08) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 3941 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (09 / STUDY BALANCE) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Understanding and home study) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (A lower understanding rating increases the assumed study target.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 700.00 Tm (The app asks for lecture understanding as a percentage. The scenario sets a weekly home-study) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 684.00 Tm (target using target = 2 + 8 x \(1 - understanding/100\). These values are illustrative.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 646 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 655.50 Tm (Understanding) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 305.00 655.50 Tm (Target per week) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 646 m 548 646 l S Q
+q 0.9333 0.9608 0.9725 rg 47 621 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 630.50 Tm (100%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 305.00 630.50 Tm (2 hours) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 621 m 548 621 l S Q
+q 1.0000 1.0000 1.0000 rg 47 596 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 605.50 Tm (75%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 305.00 605.50 Tm (4 hours) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 596 m 548 596 l S Q
+q 0.9333 0.9608 0.9725 rg 47 571 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 580.50 Tm (50%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 305.00 580.50 Tm (6 hours) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 571 m 548 571 l S Q
+q 1.0000 1.0000 1.0000 rg 47 546 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 555.50 Tm (25%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 305.00 555.50 Tm (8 hours) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 546 m 548 546 l S Q
+q 0.9333 0.9608 0.9725 rg 47 521 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 530.50 Tm (0%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 305.00 530.50 Tm (10 hours) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 521 m 548 521 l S Q
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 492.00 Tm (From study time to a deduction) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 472.00 Tm (The four study bands are represented by 1, 3.5, 7.5 and 12 hours per week. Study gap = max\(0,) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 456.00 Tm (target - representative hours\). The penalty is min\(10, 1.25 x gap\) points.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 432.00 Tm (For 25% understanding and the 2-5 hour band, the target is 8 hours, the gap is 4.5 hours and the) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 416.00 Tm (penalty is 5.625 points. With the over-10-hour band the gap becomes zero.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 340 501 63 re f Q
+q 0.0314 0.4980 0.5098 rg 47 340 3 63 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 384.50 Tm (The app fixes the baseline model's study band at 2-5 hours while applying the gap separately. This) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 369.50 Tm (avoids counting study time twice in the scenario. The target is not a clinical or educational) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 354.50 Tm (recommendation.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (09) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 3698 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (10 / PROBABILITY) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How the result is calculated) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (The displayed scenario probability is not the raw classifier output.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 688 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 696.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 700.00 Tm (Baseline grade) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 683.50 Tm (Ridge predicts a grade from the input row. The app clips this baseline to 0-100.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 652 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 660.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 664.00 Tm (Total deduction) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 647.50 Tm (Add the optional education deduction to the study-gap penalty.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 616 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 624.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 628.00 Tm (Adjusted grade) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 611.50 Tm (Display clip\(baseline grade - total deduction, 0, 100\).) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 580 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 588.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 592.00 Tm (Probability) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 575.50 Tm (For each held-out grade error r, calculate Phi\(\(baseline + r - deduction - 40\) / 2\). Average these) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 561.50 Tm (values. Phi is the standard normal cumulative distribution function.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 530 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 538.00 Tm (5) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 542.00 Tm (Class and complement) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 525.50 Tm (If the estimated pass probability is at least 50%, label the scenario Pass. Otherwise label it Fail.) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 511.50 Tm (Fail probability = 1 - pass probability.) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 452 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 452 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 481.50 Tm (40/100 is the passing mark. 50% is the decision threshold for the estimated probability. They are) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 466.50 Tm (different quantities.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 429.00 Tm (The division by 2 smooths the empirical error distribution. This scenario probability has not been) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 413.00 Tm (calibrated or validated on real education-level and understanding data. The original calibrated logistic) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 397.00 Tm (classifier is trained but is not used for the current scenario output.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (10) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 4806 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (11 / WORKED EXAMPLES) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (What changes the output?) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Computed from the current code; examples are demonstrations, not student outcomes.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 700.00 Tm (Example inputs: age 17, female, internet yes, G1=12, G2=12, absences 0, past failures 0, school) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 684.00 Tm (support no, paid classes no. Parent education and family support are omitted and imputed.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 668.00 Tm (Education is 9th standard unless noted.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 630 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 639.50 Tm (Physics scenario) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 264.00 639.50 Tm (Target / gap) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 374.00 639.50 Tm (Grade) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 452.00 639.50 Tm (Pass chance) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 630 m 548 630 l S Q
+q 0.9333 0.9608 0.9725 rg 47 605 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 614.50 Tm (25% understanding, 2-5 h/week) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 264.00 614.50 Tm (8.0 / 4.5 h) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 374.00 614.50 Tm (54.72) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 452.00 614.50 Tm (97.92%) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 605 m 548 605 l S Q
+q 1.0000 1.0000 1.0000 rg 47 580 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 589.50 Tm (25% understanding, >10 h/week) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 264.00 589.50 Tm (8.0 / 0.0 h) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 374.00 589.50 Tm (60.35) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 452.00 589.50 Tm (99.59%) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 580 m 548 580 l S Q
+q 0.9333 0.9608 0.9725 rg 47 555 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 564.50 Tm (75% understanding, 2-5 h/week) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 264.00 564.50 Tm (4.0 / 0.5 h) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 374.00 564.50 Tm (59.72) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 452.00 564.50 Tm (99.51%) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 555 m 548 555 l S Q
+q 1.0000 1.0000 1.0000 rg 47 530 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 539.50 Tm (Same 75%, postgraduate year 2) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 264.00 539.50 Tm (4.0 / 0.5 h) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 374.00 539.50 Tm (44.72) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 452.00 539.50 Tm (71.97%) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 530 m 548 530 l S Q
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 507.00 Tm (The first two rows hold the other inputs fixed. More home study closes the assumed gap. The last) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 491.00 Tm (row adds a 15-point education deduction. Small differences in displayed values can result from) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 475.00 Tm (rounding.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 445.00 Tm (A lower-mark Math example) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 425.00 Tm (With the same shared inputs, 75% understanding and 2-5 hours of study, G2=8 gives an estimated) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 409.00 Tm (37.21/100 and 39.29% pass chance. G2=12 gives 55.87/100 and 93.43% pass chance. These are) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 393.00 Tm (model scenarios, not observed outcomes.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 332 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 332 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 361.50 Tm (The high synthetic probabilities are a property of the simulated data and error distribution. They) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 346.50 Tm (should not be treated as reliable real-world confidence.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (11) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 5429 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (12 / EVALUATION) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How to read the metrics) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Metrics describe the held-out baseline models.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 686 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 695.50 Tm (Subject) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 240.00 695.50 Tm (Rows) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 328.00 695.50 Tm (Accuracy) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 442.00 695.50 Tm (Brier) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 686 m 548 686 l S Q
+q 0.9333 0.9608 0.9725 rg 47 661 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 670.50 Tm (Math \(historical\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 670.50 Tm (395) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 670.50 Tm (92.41%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 670.50 Tm (0.0571) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 661 m 548 661 l S Q
+q 1.0000 1.0000 1.0000 rg 47 636 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 645.50 Tm (Physics \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 645.50 Tm (1,500) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 645.50 Tm (92.00%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 645.50 Tm (0.0604) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 636 m 548 636 l S Q
+q 0.9333 0.9608 0.9725 rg 47 611 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 620.50 Tm (Mechanics \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 620.50 Tm (1,500) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 620.50 Tm (92.33%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 620.50 Tm (0.0599) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 611 m 548 611 l S Q
+q 1.0000 1.0000 1.0000 rg 47 586 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 595.50 Tm (Programming \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 595.50 Tm (1,500) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 595.50 Tm (90.00%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 595.50 Tm (0.0723) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 586 m 548 586 l S Q
+q 0.9333 0.9608 0.9725 rg 47 561 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 570.50 Tm (Indian Knowledge System \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 570.50 Tm (1,500) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 570.50 Tm (87.00%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 570.50 Tm (0.0827) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 561 m 548 561 l S Q
+q 1.0000 1.0000 1.0000 rg 47 536 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 545.50 Tm (Electrical / Chemistry \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 545.50 Tm (1,500 each) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 545.50 Tm (89.67% / 88.67%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 545.50 Tm (0.0754 / 0.0815) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 536 m 548 536 l S Q
+q 0.9333 0.9608 0.9725 rg 47 498 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 520.50 Tm (Electronics / Communication /) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 507.50 Tm (Environmental \(synthetic\)) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 240.00 520.50 Tm (1,500 each) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 520.50 Tm (90.00% / 92.00% /) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 328.00 507.50 Tm (89.67%) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 520.50 Tm (0.0706 / 0.0691 /) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 442.00 507.50 Tm (0.0717) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 498 m 548 498 l S Q
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 475.00 Tm (Accuracy is the fraction of correct class labels on the test split. Brier score is the mean squared) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 459.00 Tm (difference between predicted pass probability and the 0/1 outcome. Lower is better. The table uses) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 443.00 Tm (the calibrated classifier's holdout metrics.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 382 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 382 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 411.50 Tm (These metrics do not validate the education or study scenario. The same holdout errors are reused) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 396.50 Tm (to construct scenario probabilities, so a separate evaluation dataset would be needed.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (12) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 4137 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (13 / RUN AND DEMONSTRATE) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Using the application) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (A practical classroom demonstration.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 688 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 696.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 700.00 Tm (Open the project) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 683.50 Tm (In PowerShell, change into the project folder and activate the existing virtual environment if) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 669.50 Tm (needed.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 638 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 646.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 650.00 Tm (Start Streamlit) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 633.50 Tm (Run the command below. Open the local URL printed in the terminal.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 602 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 610.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 614.00 Tm (Enter student details) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 597.50 Tm (Choose age, gender, internet access, education level and year. Keep the difficulty checkbox) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 583.50 Tm (enabled to demonstrate it.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 552 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 560.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 564.00 Tm (Choose subjects) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 547.50 Tm (Select one or two subjects for a quick demo. Enter period grades, absences, study time, support) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 533.50 Tm (and lecture understanding.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 502 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 510.00 Tm (5) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 514.00 Tm (Compare scenarios) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 497.50 Tm (Submit predictions. Change only understanding or study time, then submit again. Compare the) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 483.50 Tm (study gap and pass probability.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 452 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 460.00 Tm (6) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 464.00 Tm (Show the source) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 447.50 Tm (Open Model information to distinguish historical and synthetic models. Advanced settings contains) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 433.50 Tm (optional CSV training controls.) Tj ET
+q 0.9333 0.9608 0.9725 rg 47 389 501 33 re f Q
+q 0.0314 0.4980 0.5098 rg 47 389 3 33 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 403.50 Tm (.\\.venv\\Scripts\\python.exe -m streamlit run app.py) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 366.00 Tm (To regenerate demo records and models, run .\\.venv\\Scripts\\python.exe -m) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 350.00 Tm (src.train_demo_subjects. This overwrites the generated demo CSV and model artifact. Run tests) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 334.00 Tm (with .\\.venv\\Scripts\\python.exe -m unittest discover -s tests.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (13) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 3765 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (14 / LIMITATIONS) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (What the app cannot prove) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Use these points when your teacher asks about reliability.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 688 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 696.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 700.00 Tm (Limited historical scope) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 683.50 Tm (Math records come from two Portuguese secondary schools. They do not establish performance) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 669.50 Tm (for every college, year or population.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 638 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 646.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 650.00 Tm (Synthetic subjects) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 633.50 Tm (Nine subjects use simulated data by default. Their probabilities are not validated real-world) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 619.50 Tm (probabilities.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 588 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 596.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 600.00 Tm (Assumed relationships) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 583.50 Tm (Education deductions and study targets are hand-designed. Understanding is self-reported and) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 569.50 Tm (not included in the original training data.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 538 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 546.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 550.00 Tm (Possible bias) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 533.50 Tm (Age, gender and other personal fields appear in the baseline models. Their use can introduce) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 519.50 Tm (unfair differences. Evaluate subgroup performance and consider removing sensitive features.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 488 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 496.00 Tm (5) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 500.00 Tm (No causal guarantee) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 483.50 Tm (More study closes the assumed gap in the scenario. Real learning also depends on teaching,) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 469.50 Tm (resources, prior knowledge and other factors.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 438 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 446.00 Tm (6) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 450.00 Tm (Next improvements) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 433.50 Tm (Collect consented, anonymized records across subjects and levels. Evaluate on a separate) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 419.50 Tm (cohort, check calibration and compare against a simple baseline.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (14) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 4452 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (15 / PRESENTATION) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (A short classroom script) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Adapt the wording to your own speaking style.) Tj ET
+q 0.9059 0.9569 0.9451 rg 47 648 501 63 re f Q
+q 0.0314 0.4980 0.5098 rg 47 648 3 63 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 692.50 Tm (Hello everyone. My project is Student Marks Predictor. It estimates final marks and pass/fail) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 677.50 Tm (probabilities for selected subjects. I built the interface with Streamlit and used Python, pandas and) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 662.50 Tm (scikit-learn for data preparation and models.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 625.00 Tm (For Math I use the UCI Student Performance dataset. For the other subjects I generated simulated) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 609.00 Tm (records to demonstrate the workflow. The model first estimates a baseline grade. The app then) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 593.00 Tm (applies an optional education difficulty adjustment and a study-gap adjustment based on lecture) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 577.00 Tm (understanding.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 553.00 Tm (For example, if understanding is 25%, the scenario assumes an 8-hour weekly study target. If the) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 537.00 Tm (student studies less than that target, the estimate is reduced. The passing mark is 40 out of 100.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 521.00 Tm (These scenario assumptions are not validated against real student outcomes.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 491.00 Tm (Likely questions and answers) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 457 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 466.50 Tm (Question) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 235.00 466.50 Tm (Answer) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 457 m 548 457 l S Q
+q 0.9333 0.9608 0.9725 rg 47 419 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 441.50 Tm (Why use regression?) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 441.50 Tm (It estimates a numeric final grade. Classification separately estimates) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 428.50 Tm (a pass probability during baseline training.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 419 m 548 419 l S Q
+q 1.0000 1.0000 1.0000 rg 47 381 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 403.50 Tm (Why use synthetic data?) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 403.50 Tm (It lets us demonstrate the pipeline when real subject records are) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 390.50 Tm (unavailable. It cannot validate accuracy for real learners.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 381 m 548 381 l S Q
+q 0.9333 0.9608 0.9725 rg 47 356 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 365.50 Tm (Does 90% mean guaranteed pass?) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 365.50 Tm (No. It is a scenario estimate under the model and assumptions.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 356 m 548 356 l S Q
+q 1.0000 1.0000 1.0000 rg 47 318 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 340.50 Tm (Why can more study help?) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 340.50 Tm (The assumed gap shrinks when study time meets the target. Real) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 235.00 327.50 Tm (effects need evidence.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 318 m 548 318 l S Q
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (15) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+35 0 obj
+<< /Length 4260 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (16 / REFERENCE) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Project map and sources) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (Use this page when reviewing the code.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 686 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 695.50 Tm (File or folder) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 260.00 695.50 Tm (What to open it for) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 686 m 548 686 l S Q
+q 0.9333 0.9608 0.9725 rg 47 661 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 670.50 Tm (app.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 670.50 Tm (Interface, form inputs and result table.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 661 m 548 661 l S Q
+q 1.0000 1.0000 1.0000 rg 47 623 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 645.50 Tm (src/subject_prediction.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 645.50 Tm (Subject models, target, difficulty map and study-gap) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 632.50 Tm (calculations.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 623 m 548 623 l S Q
+q 0.9333 0.9608 0.9725 rg 47 598 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 607.50 Tm (src/train_demo_subjects.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 607.50 Tm (Reproducible synthetic data generator and saved models.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 598 m 548 598 l S Q
+q 1.0000 1.0000 1.0000 rg 47 573 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 582.50 Tm (src/preprocessing.py / src/utils.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 582.50 Tm (Feature preparation, UCI conversion and file utilities.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 573 m 548 573 l S Q
+q 0.9333 0.9608 0.9725 rg 47 548 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 557.50 Tm (src/constants.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 557.50 Tm (The 40/100 pass cutoff.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 548 m 548 548 l S Q
+q 1.0000 1.0000 1.0000 rg 47 510 501 38 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 532.50 Tm (src/train.py / src/predict.py) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 532.50 Tm (Older Math comparison and prediction workflow; separate from) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 519.50 Tm (the current app path.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 510 m 548 510 l S Q
+q 0.9333 0.9608 0.9725 rg 47 485 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 494.50 Tm (models/ / tests/ / notebooks/) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 260.00 494.50 Tm (Saved artifacts, automated checks and exploratory notebooks.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 485 m 548 485 l S Q
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 456.00 Tm (Primary dataset reference) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 436.00 Tm (Cortez, P. \(2008\). Student Performance [Dataset]. UCI Machine Learning Repository. DOI:) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 420.00 Tm (10.24432/C5TG7T. Licensed CC BY 4.0.) Tj ET
+BT /F2 10 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 397.00 Tm (UCI dataset page  |  doi.org/10.24432/C5TG7T) Tj ET
+BT /F1 10 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 373.00 Tm (Documentation: Streamlit docs \(docs.streamlit.io\), scikit-learn user guide) Tj ET
+BT /F1 10 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 359.00 Tm (\(scikit-learn.org/stable/user_guide.html\), pandas docs \(pandas.pydata.org/docs/\).) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (16) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Link /Rect [47 393 292 407] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.24432/C5TG7T) >> >>
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R /Annots [36 0 R] >>
+endobj
+38 0 obj
+<< /Length 4224 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (17 / REBUILD) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (How to build and run it) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (A practical sequence for a fresh copy of the project.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 688 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 696.00 Tm (1) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 700.00 Tm (Create the environment) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 683.50 Tm (Install Python 3.12 or newer. Open PowerShell in the project folder and create a virtual) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 669.50 Tm (environment with: python -m venv .venv) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 638 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 646.00 Tm (2) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 650.00 Tm (Install dependencies) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 633.50 Tm (Use the environment's Python to install requirements.txt. This installs Streamlit, pandas,) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 619.50 Tm (scikit-learn and the other listed libraries.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 588 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 596.00 Tm (3) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 600.00 Tm (Prepare the data) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 583.50 Tm (Keep data/raw/student-mat.csv in place. The app converts the UCI fields to the project schema.) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 569.50 Tm (The demo generator creates the nine synthetic subject datasets.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 538 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 546.00 Tm (4) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 550.00 Tm (Train the demo models) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 533.50 Tm (Run the demo training command below. It writes the synthetic CSV and the joblib model artifact.) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 519.50 Tm (Existing demo files will be replaced.) Tj ET
+q 0.0314 0.4980 0.5098 rg 47 488 22 22 re f Q
+BT /F2 11 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 54.00 496.00 Tm (5) Tj ET
+BT /F2 11 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 79.00 500.00 Tm (Start and test) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 483.50 Tm (Run Streamlit and use the browser URL shown in the terminal. Run the unit tests after changing) Tj ET
+BT /F1 10.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 79.00 469.50 Tm (the scenario or data code.) Tj ET
+q 0.9333 0.9608 0.9725 rg 47 425 501 33 re f Q
+q 0.0314 0.4980 0.5098 rg 47 425 3 33 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 439.50 Tm (.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt) Tj ET
+q 0.9333 0.9608 0.9725 rg 47 380 501 33 re f Q
+q 0.0314 0.4980 0.5098 rg 47 380 3 33 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 394.50 Tm (.\\.venv\\Scripts\\python.exe -m src.train_demo_subjects) Tj ET
+q 0.9333 0.9608 0.9725 rg 47 335 501 33 re f Q
+q 0.0314 0.4980 0.5098 rg 47 335 3 33 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 349.50 Tm (.\\.venv\\Scripts\\python.exe -m streamlit run app.py) Tj ET
+BT /F1 10 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 313.00 Tm (The app fits historical subject models on first load and caches them. The separate src.train command runs an) Tj ET
+BT /F1 10 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 299.00 Tm (older, more extensive Math model comparison and can take substantially longer.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (17) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 38 0 R >>
+endobj
+40 0 obj
+<< /Length 4555 >>
+stream
+q 0.0314 0.4980 0.5098 rg 0 835 595 7 re f Q
+BT /F2 9 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 811.00 Tm (STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 9 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 385.00 811.00 Tm (CLASSROOM GUIDE) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 801 m 548 801 l S Q
+BT /F2 9 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 47.00 778.00 Tm (18 / PROBABILITY WALKTHROUGH) Tj ET
+BT /F2 23 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 47.00 746.00 Tm (Explain a probability simply) Tj ET
+BT /F1 11 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 728.00 Tm (A small example of the scenario calculation.) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 700.00 Tm (Suppose a baseline model estimates 45/100. The education and study deductions total 5 points. The) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 684.00 Tm (adjusted grade is 40/100. The app uses the model's held-out grade errors to estimate how often an) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 668.00 Tm (adjusted score might reach 40.) Tj ET
+q 0.0824 0.1686 0.2706 rg 47 630 501 25 re f Q
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 55.00 639.50 Tm (Illustrative error) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 203.00 639.50 Tm (Adjusted possible score) Tj ET
+BT /F2 9.5 Tf 1.0000 1.0000 1.0000 rg 1 0 0 1 380.00 639.50 Tm (Pass? before smoothing) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 630 m 548 630 l S Q
+q 0.9333 0.9608 0.9725 rg 47 605 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 614.50 Tm (-4 points) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 203.00 614.50 Tm (45 - 5 - 4 = 36) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 380.00 614.50 Tm (No) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 605 m 548 605 l S Q
+q 1.0000 1.0000 1.0000 rg 47 580 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 589.50 Tm (0 points) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 203.00 589.50 Tm (45 - 5 = 40) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 380.00 589.50 Tm (Yes) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 580 m 548 580 l S Q
+q 0.9333 0.9608 0.9725 rg 47 555 501 25 re f Q
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 55.00 564.50 Tm (+4 points) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 203.00 564.50 Tm (45 - 5 + 4 = 44) Tj ET
+BT /F1 9.5 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 380.00 564.50 Tm (Yes) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 555 m 548 555 l S Q
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 532.00 Tm (These three errors are a teaching example. The application uses all stored holdout errors and) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 516.00 Tm (smooths each comparison with a normal distribution of width 2 points. For the example, the) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 500.00 Tm (smoothed average is 50%, so fail probability is also 50%.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 470.00 Tm (What to say in class) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 450.00 Tm (A 50% pass estimate means the scenario places about half its smoothed probability above the) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 434.00 Tm (40-mark cutoff. It does not mean that the student will receive 50 marks. The displayed grade and) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 418.00 Tm (probability answer different questions.) Tj ET
+q 1.0000 0.9529 0.8510 rg 47 357 501 48 re f Q
+q 0.0314 0.4980 0.5098 rg 47 357 3 48 re f Q
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 386.50 Tm (An estimated grade is a point estimate. A pass probability describes uncertainty around the cutoff.) Tj ET
+BT /F1 10.5 Tf 0.0824 0.1686 0.2706 rg 1 0 0 1 58.00 371.50 Tm (Changing the assumptions can change either number.) Tj ET
+BT /F2 13 Tf 0.1412 0.3529 0.5098 rg 1 0 0 1 47.00 328.00 Tm (Useful vocabulary) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 308.00 Tm (Feature: an input. Target: the outcome to predict. Regression: predicts a number. Classification:) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 292.00 Tm (predicts a category. Holdout: data reserved for evaluation. Calibration: comparing estimated) Tj ET
+BT /F1 11 Tf 0.1490 0.2196 0.2902 rg 1 0 0 1 47.00 276.00 Tm (probabilities with observed frequencies.) Tj ET
+q 0.8353 0.8784 0.9098 RG 0.7 w 47 42 m 548 42 l S Q
+BT /F1 8 Tf 0.3255 0.4039 0.4784 rg 1 0 0 1 47.00 24.00 Tm (PROJECT LEARNING GUIDE  /  STUDENT MARKS PREDICTOR) Tj ET
+BT /F2 10 Tf 0.0314 0.4980 0.5098 rg 1 0 0 1 530.00 23.00 Tm (18) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 40 0 R >>
+endobj
+42 0 obj
+<< /Title (Student Marks Predictor - Classroom Guide) /Subject (Project learning guide) /Creator (Student Marks Predictor) >>
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000240 00000 n 
+0000000337 00000 n 
+0000000439 00000 n 
+0000004918 00000 n 
+0000005054 00000 n 
+0000010714 00000 n 
+0000010850 00000 n 
+0000015716 00000 n 
+0000015853 00000 n 
+0000020392 00000 n 
+0000020530 00000 n 
+0000025337 00000 n 
+0000025475 00000 n 
+0000029478 00000 n 
+0000029616 00000 n 
+0000032818 00000 n 
+0000032956 00000 n 
+0000036903 00000 n 
+0000037041 00000 n 
+0000041035 00000 n 
+0000041173 00000 n 
+0000044924 00000 n 
+0000045062 00000 n 
+0000049921 00000 n 
+0000050059 00000 n 
+0000055541 00000 n 
+0000055679 00000 n 
+0000059869 00000 n 
+0000060007 00000 n 
+0000063825 00000 n 
+0000063963 00000 n 
+0000068468 00000 n 
+0000068606 00000 n 
+0000072919 00000 n 
+0000073064 00000 n 
+0000073219 00000 n 
+0000077496 00000 n 
+0000077634 00000 n 
+0000082242 00000 n 
+0000082380 00000 n 
+trailer
+<< /Size 43 /Root 1 0 R /Info 42 0 R >>
+startxref
+82522
+%%EOF
