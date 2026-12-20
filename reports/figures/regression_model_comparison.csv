@@ -1,0 +1,7 @@
+Model,MAE,MSE,RMSE,R2
+Linear Regression,6.7938,101.809,10.09,0.7972
+Decision Tree Regressor,4.8101,71.519,8.4569,0.8576
+Random Forest Regressor,5.2919,65.533,8.0952,0.8695
+Gradient Boosting Regressor,5.1423,64.0206,8.0013,0.8725
+XGBoost Regressor,5.2208,66.8114,8.1738,0.8669
+Tuned Random Forest Regressor,5.3014,65.826,8.1133,0.8689

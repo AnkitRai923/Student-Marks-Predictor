@@ -1,0 +1,53 @@
+{
+  "classification_cv_scores": {},
+  "classification_metrics": {
+    "Accuracy": 0.9114,
+    "F1": 0.9481,
+    "Precision": 0.9143,
+    "Recall": 0.9846
+  },
+  "classification_training_note": "Previous model parameters reused; recalibrated at the new cutoff.",
+  "dataset": "UCI Student Performance, Mathematics subset",
+  "dataset_rows": 395,
+  "feature_columns": [
+    "gender",
+    "age",
+    "study_time",
+    "absences",
+    "mother_education",
+    "father_education",
+    "internet_access",
+    "school_support",
+    "family_support",
+    "paid_classes",
+    "past_failures",
+    "period1_grade",
+    "period2_grade"
+  ],
+  "model_selection": "5-fold cross-validation on training split; metrics below are held-out test results",
+  "pass_threshold": 40.0,
+  "pass_threshold_source_scale": 8.0,
+  "regression_best_params": {
+    "model__max_depth": null,
+    "model__max_features": 0.8,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 5,
+    "model__n_estimators": 250
+  },
+  "regression_cv_scores": {
+    "Decision Tree Regressor": -11.198909795613025,
+    "Gradient Boosting Regressor": -8.503572772590937,
+    "Linear Regression": -9.465221066824693,
+    "Random Forest Regressor": -7.93405704811421,
+    "Tuned Random Forest Regressor": -7.923730423725448,
+    "XGBoost Regressor": -8.336107635498047
+  },
+  "regression_metrics": {
+    "MAE": 5.3014,
+    "MSE": 65.826,
+    "R2": 0.8689,
+    "RMSE": 8.1133
+  },
+  "selected_classifier_model": "Retrained classifier using previous parameters",
+  "selected_regression_model": "Tuned Random Forest Regressor"
+}
